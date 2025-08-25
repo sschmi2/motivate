@@ -1,4 +1,4 @@
-**Kirby Timer**
+**Motivate**
 
 A motivational phrase app with a greek god background. Click the refresh button to see a new preset motivational phrase!
 
